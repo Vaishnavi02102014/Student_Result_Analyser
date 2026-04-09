@@ -1,24 +1,6 @@
 # 🚀 Student Result Analysis System
 
-🔥 Build a complete Data Analysis Project using **Python, Pandas & Streamlit** in just **45 minutes (One Shot)**!
-
-📌 Part of: **Super Sunday Project Series 🚀**  
-👉 New project every Sunday  
-👉 Learn by building real-world projects
-
-Watch Video : https://youtu.be/v97xEEqj1MY?si=9_WpIZG6AlgS96li
-
----
-
-## ⭐ Support & Follow
-
-If this project helps you:
-
-⭐ Star this repository  
-👤 Follow me on GitHub for more projects  
-📺 Watch full video:
-
----
+🔥 Build a complete Data Analysis Project using **Python, Pandas & Streamlit**!
 
 ## 🎥 Project Preview
 
@@ -30,17 +12,6 @@ If this project helps you:
 <img width="1349" height="515" alt="image" src="https://github.com/user-attachments/assets/09485c75-3629-4b0e-8297-9a9260ccba49" />
 *Topper
 <img width="1365" height="535" alt="image" src="https://github.com/user-attachments/assets/f8f63558-a1cc-4db6-b75a-1c0c4d1a154e" />
-
----
-
-## 💡 Why This Project?
-
-If you understand this project, you can:
-
-✔ Build your own data analysis apps  
-✔ Understand Pandas practically  
-✔ Work with real datasets  
-✔ Create portfolio-ready projects
 
 ---
 
